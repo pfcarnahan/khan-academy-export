@@ -93,6 +93,10 @@ The site answers plain curl with a bot-challenge page, so requests are made with
 
 Khan Academy can change its API at any time. If a query returns `Operation not found in safelist` or `query did not validate against schema`, the safelist has moved on: refresh `hashes.json` or open an issue.
 
+## Disclaimer
+
+This tool was created by an AI agent under my direction. I have used it myself, but use at your own risk. (it should be fine though)
+
 ## Legal / etiquette
 
 Use it on your own account, or on a profile whose public data you are allowed to archive. Khan Academy's Terms of Service prohibit scraping; this tool exists for people backing up their own work before the social features are retired. Data is from an internal API and is not an official Khan Academy export. This project is not affiliated with Khan Academy.
