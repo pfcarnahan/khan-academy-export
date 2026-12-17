@@ -1,0 +1,22 @@
+{
+  "name": "khan-academy-export",
+  "version": "1.0.0",
+  "description": "Back up a Khan Academy profile: programs and source code, authored discussion history, comments on programs, badges, statistics, and (with sign-in) self-only data such as email and learning progress.",
+  "type": "module",
+  "bin": {
+    "ka-export": "./ka-export.mjs"
+  },
+  "scripts": {
+    "start": "node ka-export.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": ["khan-academy", "export", "backup", "archive", "graphql"],
+  "license": "MIT",
+  "author": "Peter Carnahan",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pfcarnahan/khan-academy-export"
+  }
+}
